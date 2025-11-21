@@ -32,12 +32,6 @@ Once installed, simply press the Escape key on any webpage to close the current 
 - `content.js` - Content script that listens for the Escape key press
 - `icons/` - Directory containing extension icons
 
-### Adding Icons
-
-Before packaging the extension, you'll need to add icon files:
-- Create 48x48 and 96x96 pixel PNG icons
-- Place them in the `icons` directory as `icon-48.png` and `icon-96.png`
-
 ## Packaging
 
 To create a packaged extension:
