@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Page for Tab Close Extension</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+        }
+        .container {
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            padding: 20px;
+            margin-top: 20px;
+            background-color: #f9f9f9;
+        }
+        h1 {
+            color: #333;
+        }
+        .key {
+            display: inline-block;
+            background-color: #eee;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            padding: 2px 8px;
+            margin: 0 5px;
+            font-family: monospace;
+        }
+        .note {
+            color: #666;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>Tab Close Extension Test Page</h1>
+    
+    <div class="container">
+        <h2>Testing Instructions</h2>
+        <p>This page is for testing the "Tab Close on Escape" Firefox extension.</p>
+        <p>If the extension is properly installed, pressing the <span class="key">Esc</span> key should close this tab.</p>
+        
+        <h3>Steps to Test:</h3>
+        <ol>
+            <li>Make sure the extension is installed in Firefox</li>
+            <li>Press the <span class="key">Esc</span> key</li>
+            <li>The tab should close immediately</li>
+        </ol>
+        
+        <p class="note">Note: If the tab doesn't close, check the browser console for any error messages.</p>
+    </div>
+    
+    <div class="container">
+        <h2>Extension Information</h2>
+        <p>This extension is designed to close the current tab when the Escape key is pressed.</p>
+        <p>It works by:</p>
+        <ol>
+            <li>Listening for the Escape key press event</li>
+            <li>Sending a message to the background script</li>
+            <li>The background script then closes the current active tab</li>
+        </ol>
+    </div>
+</body>
+</html>
